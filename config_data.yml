@@ -62,6 +62,10 @@ inputs:
     git_data_dir: data
   - class: InputSdmxMeta
     meta_suffix: __GLOBAL
+#  for local SDG word metadata files
+  - class: InputWordMeta
+    path_pattern: meta/*-*.docm
+    git: true
 
 # Translations
 # ------------
