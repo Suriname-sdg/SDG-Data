@@ -5943,8 +5943,8 @@
       "title": "Amount of fossil-fuel subsidies per unit of GDP (production and consumption)"
     },
     {
-      "path": "2-2-4/data.csv",
-      "name": "2-2-4",
+      "path": "11-5-3/data.csv",
+      "name": "11-5-3",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -5964,7 +5964,7 @@
           }
         ]
       },
-      "title": "Prevalence of minimum dietary diversity, by population group (children aged 6 to 23.9 months and non-pregnant women aged 15 to 49 years)"
+      "title": "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters"
     },
     {
       "path": "8-9-2/data.csv",
@@ -5991,8 +5991,8 @@
       "title": "Employed persons in the tourism industries"
     },
     {
-      "path": "11-5-3/data.csv",
-      "name": "11-5-3",
+      "path": "2-2-4/data.csv",
+      "name": "2-2-4",
       "profile": "tabular-data-resource",
       "scheme": "file",
       "format": "csv",
@@ -6012,7 +6012,7 @@
           }
         ]
       },
-      "title": "(a) Damage to critical infrastructure and (b) number of disruptions to basic services, attributed to disasters"
+      "title": "Prevalence of minimum dietary diversity, by population group (children aged 6 to 23.9 months and non-pregnant women aged 15 to 49 years)"
     },
     {
       "path": "11-c-1/data.csv",
