@@ -12,8 +12,21 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Year"
+          },
+          {
+            "name": "Degree of Urbanisation",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Urban",
+                "Rural Coastal",
+                "Rural Interior",
+                ""
+              ]
+            },
+            "title": "Degree of Urbanisation"
           },
           {
             "name": "Value",
