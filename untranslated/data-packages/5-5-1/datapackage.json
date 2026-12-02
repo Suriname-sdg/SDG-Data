@@ -12,7 +12,18 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number"
+            "type": "integer"
+          },
+          {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Proportion of seats held by women in the Cabinet of the Republic of Suriname",
+                "Proportion of seats held by women in the National Assembly of Suriname",
+                ""
+              ]
+            }
           },
           {
             "name": "Value",
