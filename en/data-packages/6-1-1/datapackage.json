@@ -16,7 +16,29 @@
             "title": "Year"
           },
           {
-            "name": "Degree of Urbanisation",
+            "name": "series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Proportion of Population with Access to Improved Drinking Water Services in Suriname",
+                ""
+              ]
+            },
+            "title": "series"
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Percentages",
+                ""
+              ]
+            },
+            "title": "unit"
+          },
+          {
+            "name": "organisation",
             "type": "string",
             "constraints": {
               "enum": [
@@ -26,7 +48,27 @@
                 ""
               ]
             },
-            "title": "Degree of Urbanisation"
+            "title": "organisation"
+          },
+          {
+            "name": "REF_AREA",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Paramaribo",
+                "Wanica",
+                "Nickerie",
+                "Coronie",
+                "Saramacca",
+                "Commewijne",
+                "Marowijne",
+                "Para",
+                "Brokopondo",
+                "Sipaliwini",
+                ""
+              ]
+            },
+            "title": "REF_AREA"
           },
           {
             "name": "Value",

@@ -1,17 +1,37 @@
-Year,Degree of Urbanisation,Value
-2000,Urban,92.6
-2000,Rural Coastal,66.6
-2000,Rural Interior,20.0
-2000,,72.6
-2006,Urban,97.1
-2006,Rural Coastal,97.9
-2006,Rural Interior,44.8
-2006,,91.7
-2010,Urban,98.6
-2010,Rural Coastal,95.9
-2010,Rural Interior,70.7
-2010,,95.0
-2018,Urban,99.2
-2018,Rural Coastal,97.5
-2018,Rural Interior,91.0
-2018,,98.2
+Year,series,unit,organisation,REF_AREA,Value
+2000,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Urban,,92.6
+2006,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Urban,,97.1
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Urban,,98.6
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Urban,,99.2
+2000,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Coastal,,66.6
+2006,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Coastal,,97.9
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Coastal,,95.9
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Coastal,,97.5
+2000,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Interior,,20.0
+2006,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Interior,,44.8
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Interior,,70.7
+2000,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,,72.6
+2006,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,,91.7
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,,95.0
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,,98.2
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,Rural Interior,,91.0
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Paramaribo,99.1
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Paramaribo,99.6
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Wanica,97.4
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Wanica,98.7
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Nickerie,97.9
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Nickerie,99.3
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Coronie,100.0
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Coronie,100.0
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Saramacca,96.7
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Saramacca,97.9
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Commewijne,96.7
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Commewijne,97.9
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Marowijne,91.1
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Marowijne,95.7
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Para,96.5
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Para,97.3
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Brokopondo,89.4
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Brokopondo,97.4
+2010,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Sipaliwini,64.5
+2018,Proportion of Population with Access to Improved Drinking Water Services in Suriname,Percentages,,Sipaliwini,84.5
