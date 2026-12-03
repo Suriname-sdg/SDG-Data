@@ -1,1 +1,17 @@
-Year,Value
+Year,Degree of Urbanisation,Value
+2000,Urban,92.6
+2000,Rural Coastal,66.6
+2000,Rural Interior,20.0
+2000,,72.6
+2006,Urban,97.1
+2006,Rural Coastal,97.9
+2006,Rural Interior,44.8
+2006,,91.7
+2010,Urban,98.6
+2010,Rural Coastal,95.9
+2010,Rural Interior,70.7
+2010,,95.0
+2018,Urban,99.2
+2018,Rural Coastal,97.5
+2018,Rural Interior,91.0
+2018,,98.2

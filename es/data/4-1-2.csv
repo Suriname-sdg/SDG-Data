@@ -1,1 +1,25 @@
-Year,Value
+Year,Series,Sex,Value
+2017,Primary Completion Rate,Male,62.89
+2017,Primary Completion Rate,Female,76.12
+2017,Primary Completion Rate,,69.4
+2017,Secondary Completion Rate,Male,46.41
+2017,Secondary Completion Rate,Female,68.34
+2017,Secondary Completion Rate,,57.16
+2018,Primary Completion Rate,Male,90.55
+2018,Primary Completion Rate,Female,95.07
+2018,Primary Completion Rate,,92.81
+2018,Secondary Completion Rate,Male,74.67
+2018,Secondary Completion Rate,Female,56.14
+2018,Secondary Completion Rate,,65.33
+2019,Primary Completion Rate,Male,81.71
+2019,Primary Completion Rate,Female,90.46
+2019,Primary Completion Rate,,89.82
+2019,Secondary Completion Rate,Male,60.3
+2019,Secondary Completion Rate,Female,86.8
+2019,Secondary Completion Rate,,73.3
+2020,Primary Completion Rate,Male,90.16
+2020,Primary Completion Rate,Female,111.7
+2020,Primary Completion Rate,,89.32
+2020,Secondary Completion Rate,Male,65.22
+2020,Secondary Completion Rate,Female,89.6
+2020,Secondary Completion Rate,,77.01
