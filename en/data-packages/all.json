@@ -3,6 +3,71 @@
   "title": "All indicators",
   "resources": [
     {
+      "path": "2-3-1/data.csv",
+      "name": "2-3-1",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer",
+            "title": "Year"
+          },
+          {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Volume of agricultural production of small-scale food producer in annual crop per number of days",
+                ""
+              ]
+            },
+            "title": "Series"
+          },
+          {
+            "name": "Annual Crops",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Cassava",
+                "Maize",
+                "Mung beans",
+                "Other Pulses",
+                "Other roots",
+                "Paddy",
+                "Peanuts",
+                "Vegetables",
+                "Watermelon",
+                ""
+              ]
+            },
+            "title": "Annual Crops"
+          },
+          {
+            "name": "Unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "kilograms",
+                ""
+              ]
+            },
+            "title": "Unit"
+          },
+          {
+            "name": "Value",
+            "type": "integer",
+            "title": "Value"
+          }
+        ]
+      },
+      "title": "Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size"
+    },
+    {
       "path": "4-1-2/data.csv",
       "name": "4-1-2",
       "profile": "tabular-data-resource",
@@ -128,71 +193,6 @@
         ]
       },
       "title": "Proportion of population using safely managed drinking water services"
-    },
-    {
-      "path": "Indicator_2-3-1/data.csv",
-      "name": "Indicator_2-3-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "integer",
-            "title": "Year"
-          },
-          {
-            "name": "Series",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Volume of agricultural production of small-scale food producer in annual crop per number of days",
-                ""
-              ]
-            },
-            "title": "Series"
-          },
-          {
-            "name": "Annual Crops",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "Cassava",
-                "Maize",
-                "Mung beans",
-                "Other Pulses",
-                "Other roots",
-                "Paddy",
-                "Peanuts",
-                "Vegetables",
-                "Watermelon",
-                ""
-              ]
-            },
-            "title": "Annual Crops"
-          },
-          {
-            "name": "Unit",
-            "type": "string",
-            "constraints": {
-              "enum": [
-                "kilograms",
-                ""
-              ]
-            },
-            "title": "Unit"
-          },
-          {
-            "name": "Value",
-            "type": "integer",
-            "title": "Value"
-          }
-        ]
-      },
-      "title": "Indicator_2-3-1"
     },
     {
       "path": "5-5-1/data.csv",
@@ -1438,30 +1438,6 @@
         ]
       },
       "title": "Research and development expenditure as a proportion of GDP"
-    },
-    {
-      "path": "2-3-1/data.csv",
-      "name": "2-3-1",
-      "profile": "tabular-data-resource",
-      "scheme": "file",
-      "format": "csv",
-      "hashing": "md5",
-      "encoding": "utf-8",
-      "schema": {
-        "fields": [
-          {
-            "name": "Year",
-            "type": "number",
-            "title": "Year"
-          },
-          {
-            "name": "Value",
-            "type": "number",
-            "title": "Value"
-          }
-        ]
-      },
-      "title": "Volume of production per labour unit by classes of farming/pastoral/forestry enterprise size"
     },
     {
       "path": "17-15-1/data.csv",

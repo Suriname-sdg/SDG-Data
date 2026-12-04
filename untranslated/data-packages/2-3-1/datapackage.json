@@ -12,11 +12,49 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number"
+            "type": "integer"
+          },
+          {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Volume of agricultural production of small-scale food producer in annual crop per number of days",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Annual Crops",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Cassava",
+                "Maize",
+                "Mung beans",
+                "Other Pulses",
+                "Other roots",
+                "Paddy",
+                "Peanuts",
+                "Vegetables",
+                "Watermelon",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "kilograms",
+                ""
+              ]
+            }
           },
           {
             "name": "Value",
-            "type": "number"
+            "type": "integer"
           }
         ]
       }
