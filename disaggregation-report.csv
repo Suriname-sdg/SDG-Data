@@ -4,5 +4,6 @@ organisation,1,3
 REF_AREA,1,10
 series,1,1
 Sex,1,2
+Status,1,4
+Unit,2,3
 unit,1,1
-Unit,1,1

@@ -12,12 +12,50 @@
         "fields": [
           {
             "name": "Year",
-            "type": "number",
+            "type": "integer",
             "title": "Año"
           },
           {
+            "name": "Series",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Number of people who died, went missing or were directly affected by disasters",
+                "Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",
+                ""
+              ]
+            },
+            "title": "Series"
+          },
+          {
+            "name": "Status",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Affected",
+                "Dead",
+                "Injured",
+                "Afected",
+                ""
+              ]
+            },
+            "title": "Status"
+          },
+          {
+            "name": "Unit",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Number",
+                "Ratio per 100.0000 people",
+                ""
+              ]
+            },
+            "title": "Unit"
+          },
+          {
             "name": "Value",
-            "type": "number",
+            "type": "string",
             "title": "Value"
           }
         ]

@@ -1,1 +1,32 @@
-Year,Value
+Year,Series,Status,Unit,Value
+2011,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,50
+2012,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,260
+2013,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,300
+2014,"Number of people who died, went missing or were directly affected by disasters",Dead,Number,1
+2014,"Number of people who died, went missing or were directly affected by disasters",Injured,Number,4
+2014,"Number of people who died, went missing or were directly affected by disasters",Afected,Number,300
+2015,"Number of people who died, went missing or were directly affected by disasters",Dead,Number,1
+2915,"Number of people who died, went missing or were directly affected by disasters",Injured,Number,3
+2015,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,790
+2016,"Number of people who died, went missing or were directly affected by disasters",Injured,Number,2
+2016,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,36
+2017,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,109
+2018,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,22
+2019,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,74
+2020,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,3
+2021,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,75
+2022,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,"3,810"
+2023,"Number of people who died, went missing or were directly affected by disasters",Affected,Number,106
+2011,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,10
+2012,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,48
+2013,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,55
+2014,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,55
+2015,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,139.96
+2016,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,6.6
+2017,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,18.68
+2018,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,3.73
+2019,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,12.37
+2020,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,0.5
+2021,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,12.2
+2022,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,609.7
+2023,"Proportion of people who died, went missing or were directly affected by disasters per 100.000 people",,Ratio per 100.0000 people,16.7
