@@ -30,3 +30,6 @@ reporting_status: complete
 sort: ''
 standalone: false
 tags: []
+proxy: both
+proxy_series:
+  - Number of people who died, went missing or were directly affected by disasters
